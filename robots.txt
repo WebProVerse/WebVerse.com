@@ -1,0 +1,13 @@
+# WEB VERSE — robots.txt
+User-agent: *
+Allow: /
+Disallow: /api/
+Disallow: /admin-dashboard.html
+Disallow: /customer-dashboard.html
+Disallow: /login.html
+Disallow: /register.html
+Disallow: /forgot-password.html
+Disallow: /reset-password.html
+Disallow: /start-project.html
+
+Sitemap: /sitemap.xml

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" role="img" aria-label="WEB VERSE">
+  <defs>
+    <linearGradient id="lgMark" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5B8CFF"/>
+      <stop offset="0.5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="lgText" x1="90" y1="40" x2="280" y2="52" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8FB0FF"/>
+      <stop offset="0.55" stop-color="#B49BFF"/>
+      <stop offset="1" stop-color="#6EE7F5"/>
+    </linearGradient>
+    <linearGradient id="lgTile" x1="4" y1="2" x2="60" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0C1326"/>
+      <stop offset="1" stop-color="#05070F"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(0,12)">
+    <rect x="1.4" y="1.4" width="61.2" height="61.2" rx="17" fill="url(#lgTile)"/>
+    <rect x="1.4" y="1.4" width="61.2" height="61.2" rx="17" fill="none" stroke="url(#lgMark)" stroke-opacity="0.55" stroke-width="1.4"/>
+    <path d="M15 19.5 L23.6 44.2 L32 30.2 L40.4 44.2 L49 19.5"
+          fill="none" stroke="url(#lgMark)" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M19.5 51.5 Q32 56 44.5 51.5" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+
+  <text x="84" y="46" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="3.2">
+    <tspan fill="#F2F5FF">WEB</tspan><tspan fill="url(#lgText)" dx="9">VERSE</tspan>
+  </text>
+  <text x="86" y="67" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="8.6" font-weight="600" letter-spacing="5.4" fill="#8291B4">DIGITAL EXPERIENCES</text>
+</svg>

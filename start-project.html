@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Start a Project — WEB VERSE</title>
+  <meta name="description"
+    content="Submit your website project to WEB VERSE. Tell us about your organisation, the website you need, your features, budget and timeline.">
+  <meta name="theme-color" content="#05070f">
+  <meta name="robots" content="noindex,follow">
+  <link rel="icon" href="assets/logo/globe.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="assets/logo/globe.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/order.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="WEB VERSE — home">
+        <span class="brand-mark globe-mark"><img src="assets/logo/globe.jpg" alt=""></span>
+        <span class="brand-word">WEB <em>VERSE</em></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a class="btn btn-sm btn-primary" href="start-project.html">Start a Project</a>
+      </div>
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav"
+        aria-label="Open menu">
+        <svg class="icon" aria-hidden="true">
+          <use href="assets/icons/icons.svg#i-menu"></use>
+        </svg>
+      </button>
+    </div>
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="index.html" data-nav>Home</a>
+      <a href="services.html" data-nav>Services</a>
+      <a href="portfolio.html" data-nav>Portfolio</a>
+      <a href="about.html" data-nav>About</a>
+      <a href="contact.html" data-nav>Contact</a>
+      <div class="mobile-auth">
+        <a class="btn btn-primary" href="start-project.html">Start a Project</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="order-shell">
+    <div class="container">
+      <div class="order-head">
+        <span class="eyebrow">Start a project</span>
+        <h1>Tell us what you want to build.</h1>
+        <p>Three short steps. You will receive an order ID immediately, and a written response with scope, timeline and
+          a fixed quote — usually within one working day.</p>
+      </div>
+
+      <!-- Order form -->
+      <div id="order-app" hidden>
+        <div class="order-layout">
+          <div>
+            <div class="steps" aria-label="Form progress">
+              <div class="step-item is-active" data-step-indicator="1"><span class="n">1</span><span class="t">Your
+                  details</span></div>
+              <span class="step-line" aria-hidden="true"></span>
+              <div class="step-item" data-step-indicator="2"><span class="n">2</span><span class="t">The project</span>
+              </div>
+              <span class="step-line" aria-hidden="true"></span>
+              <div class="step-item" data-step-indicator="3"><span class="n">3</span><span class="t">Review &amp;
+                  submit</span></div>
+            </div>
+
+            <form class="order-card-panel" id="order-form" novalidate>
+              <div class="form-alert form-alert--error" id="order-error" hidden>
+                <svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-alert"></use>
+                </svg>
+                <div></div>
+              </div>
+
+              <!-- STEP 1 -->
+              <section class="order-step is-active" data-step="1" aria-labelledby="step1-title">
+                <h2 id="step1-title">Your details</h2>
+                <p>So we know who we are talking to and how to reach you.</p>
+
+                <div class="form-grid">
+                  <div class="field">
+                    <label for="o-name">Full name <span class="req">*</span></label>
+                    <input class="input" id="o-name" name="fullName" type="text" autocomplete="name" required>
+                  </div>
+                  <div class="field">
+                    <label for="o-email">Email address <span class="req">*</span></label>
+                    <input class="input" id="o-email" name="email" type="email" autocomplete="email" required>
+                  </div>
+                  <div class="field">
+                    <label for="o-whatsapp">WhatsApp number <span class="req">*</span></label>
+                    <input class="input" id="o-whatsapp" name="whatsapp" type="tel" autocomplete="tel"
+                      placeholder="+256 7XX XXX XXX" required>
+                    <span class="hint">Include the country code if you are outside Uganda.</span>
+                  </div>
+                  <div class="field">
+                    <label for="o-org">Business or organisation <span class="hint">optional</span></label>
+                    <input class="input" id="o-org" name="organization" type="text" autocomplete="organization"
+                      placeholder="e.g. Redheads Japa Cafe">
+                  </div>
+                  <div class="field span-2">
+                    <label for="o-type">Type of website required <span class="req">*</span></label>
+                    <select class="select" id="o-type" name="websiteType" required>
+                      <option value="">Select a website type…</option>
+                      <option>Business website</option>
+                      <option>Restaurant website</option>
+                      <option>School website</option>
+                      <option>Football academy website</option>
+                      <option>E-commerce website</option>
+                      <option>Portfolio website</option>
+                      <option>Personal website</option>
+                      <option>Other</option>
+                    </select>
+                  </div>
+                </div>
+
+                <div class="step-actions">
+                  <span class="form-note">Step 1 of 3</span>
+                  <button class="btn btn-primary" type="button" data-next="2">
+                    Continue
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/icons/icons.svg#i-arrow-right"></use>
+                    </svg>
+                  </button>
+                </div>
+              </section>
+
+              <!-- STEP 2 -->
+              <section class="order-step" data-step="2" aria-labelledby="step2-title">
+                <h2 id="step2-title">The project</h2>
+                <p>The more detail you give, the more accurate our quote will be.</p>
+
+                <div class="form-grid">
+                  <div class="field span-2">
+                    <label for="o-title">Project name <span class="req">*</span></label>
+                    <input class="input" id="o-title" name="projectTitle" type="text"
+                      placeholder="e.g. New restaurant website with online menu" required>
+                  </div>
+                  <div class="field span-2">
+                    <label for="o-desc">Description of the project <span class="req">*</span></label>
+                    <textarea class="textarea" id="o-desc" name="description" rows="6"
+                      placeholder="What does your organisation do? What should the website achieve? Who is it for? Mention any pages or content you already have."
+                      required></textarea>
+                    <span class="hint">At least 20 characters.</span>
+                  </div>
+                  <div class="field span-2">
+                    <label>Features required <span class="hint">select all that apply</span></label>
+                    <div class="chip-group" id="feature-chips">
+                      <label class="chip-check"><input type="checkbox" name="features"
+                          value="Online booking / reservations"><span>Online booking</span></label>
+                      <label class="chip-check"><input type="checkbox" name="features"
+                          value="Contact forms"><span>Contact forms</span></label>
+                      <label class="chip-check"><input type="checkbox" name="features"
+                          value="E-commerce / online payments"><span>E-commerce</span></label>
+                      <label class="chip-check"><input type="checkbox" name="features"
+                          value="Blog or news section"><span>Blog / news</span></label>
+                      <label class="chip-check"><input type="checkbox" name="features"
+                          value="Photo & video gallery"><span>Gallery</span></label>
+                      <label class="chip-check"><input type="checkbox" name="features"
+                          value="Multi-language support"><span>Multi-language</span></label>
+                      <label class="chip-check"><input type="checkbox" name="features"
+                          value="WhatsApp integration"><span>WhatsApp</span></label>
+                      <label class="chip-check"><input type="checkbox" name="features"
+                          value="Admin dashboard"><span>Admin dashboard</span></label>
+                      <label class="chip-check"><input type="checkbox" name="features" value="SEO setup"><span>SEO
+                          setup</span></label>
+                      <label class="chip-check"><input type="checkbox" name="features"
+                          value="Live chat / AI assistant"><span>Live chat</span></label>
+                      <label class="chip-check"><input type="checkbox" name="features"
+                          value="Newsletter signup"><span>Newsletter</span></label>
+                      <label class="chip-check"><input type="checkbox" name="features"
+                          value="Social media integration"><span>Social media</span></label>
+                    </div>
+                  </div>
+                  <div class="field">
+                    <label for="o-budget">Preferred budget</label>
+                    <select class="select" id="o-budget" name="budget">
+                      <option value="">Not sure yet</option>
+                      <option>Under UGX 1,000,000</option>
+                      <option>UGX 1,000,000 – 2,500,000</option>
+                      <option>UGX 2,500,000 – 5,000,000</option>
+                      <option>UGX 5,000,000 – 10,000,000</option>
+                      <option>Above UGX 10,000,000</option>
+                      <option>Prefer to discuss</option>
+                    </select>
+                    <span class="hint">A range helps us scope realistically. It is not a commitment.</span>
+                  </div>
+                  <div class="field">
+                    <label for="o-date">Expected completion date</label>
+                    <input class="input" id="o-date" name="expectedDate" type="date">
+                    <span class="hint">Optional — tell us if you are working to a fixed date.</span>
+                  </div>
+                  <div class="field span-2">
+                    <label for="o-extra">Additional information <span class="hint">optional</span></label>
+                    <textarea class="textarea" id="o-extra" name="additionalInfo" rows="3"
+                      placeholder="Existing website, brand assets, examples you like, links, anything else we should know."></textarea>
+                  </div>
+                </div>
+
+                <div class="step-actions">
+                  <button class="btn btn-ghost" type="button" data-back="1">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/icons/icons.svg#i-arrow-left"></use>
+                    </svg>
+                    Back
+                  </button>
+                  <button class="btn btn-primary" type="button" data-next="3">
+                    Review
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/icons/icons.svg#i-arrow-right"></use>
+                    </svg>
+                  </button>
+                </div>
+              </section>
+
+              <!-- STEP 3 -->
+              <section class="order-step" data-step="3" aria-labelledby="step3-title">
+                <h2 id="step3-title">Review &amp; submit</h2>
+                <p>Check everything is correct. You can go back and edit any step.</p>
+
+                <dl class="review-list" id="review-list"></dl>
+
+                <div class="form-alert form-alert--info" style="margin-top:18px">
+                  <svg class="icon" aria-hidden="true">
+                    <use href="assets/icons/icons.svg#i-lock"></use>
+                  </svg>
+                  <div>Your details are used only to respond to this project. On the next page you will see exactly what
+                    you ordered and can send it by WhatsApp or email.</div>
+                </div>
+
+                <div class="step-actions">
+                  <button class="btn btn-ghost" type="button" data-back="2">
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/icons/icons.svg#i-arrow-left"></use>
+                    </svg>
+                    Back
+                  </button>
+                  <button class="btn btn-primary" type="submit" id="order-submit">
+                    Submit order
+                    <svg class="icon" aria-hidden="true">
+                      <use href="assets/icons/icons.svg#i-check"></use>
+                    </svg>
+                  </button>
+                </div>
+              </section>
+            </form>
+          </div>
+
+          <aside class="order-aside">
+            <div class="aside-card">
+              <h3>What happens next</h3>
+              <ul class="aside-list">
+                <li><svg class="icon" aria-hidden="true">
+                    <use href="assets/icons/icons.svg#i-check-circle"></use>
+                  </svg>You get a clear summary of everything you ordered.</li>
+                <li><svg class="icon" aria-hidden="true">
+                    <use href="assets/icons/icons.svg#i-message"></use>
+                  </svg>We review the brief and reply on WhatsApp or email.</li>
+                <li><svg class="icon" aria-hidden="true">
+                    <use href="assets/icons/icons.svg#i-file"></use>
+                  </svg>You receive scope, timeline and a fixed quote in writing.</li>
+                <li><svg class="icon" aria-hidden="true">
+                    <use href="assets/icons/icons.svg#i-code"></use>
+                  </svg>Work starts once you approve the quote — we keep you updated personally.</li>
+              </ul>
+            </div>
+
+            <div class="aside-card aside-card--help">
+              <h3>Need help first?</h3>
+              <p>Not sure which website type or features you need? Send a message and we will help you scope it.</p>
+              <a class="btn btn-ghost btn-sm btn-block"
+                href="https://wa.me/256751802927?text=Hello%20WEB%20VERSE%2C%20I%20need%20help%20scoping%20a%20website%20project."
+                target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-whatsapp"></use>
+                </svg>
+                WhatsApp the team
+              </a>
+            </div>
+
+
+
+            <!-- Success -->
+            <div id="order-success" hidden>
+              <div class="success-box">
+                <div class="tick"><svg class="icon" aria-hidden="true">
+                    <use href="assets/icons/icons.svg#i-check"></use>
+                  </svg></div>
+                <h1>Order received.</h1>
+                <p>Your order is ready. Send it to us using one of the buttons on the receipt page.</p>
+                <div class="order-receipt">
+                  <span>Your order ID</span>
+                  <strong id="success-order-id">—</strong>
+                </div>
+                <p class="text-sm text-muted" id="success-email-note" style="margin-bottom:22px"></p>
+                <div class="success-actions">
+                  <a class="btn btn-primary" href="order-confirmation.html">View your order</a>
+                  <a class="btn btn-ghost" href="start-project.html">Submit another project</a>
+                </div>
+              </div>
+            </div>
+        </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top:0">
+        <span>© <span data-year>2026</span> WEB VERSE. All Rights Reserved.</span>
+        <span class="made"><a href="index.html">Back to homepage</a><span class="dot-sep" aria-hidden="true"></span><a
+            href="contact.html">Contact</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/core.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/orders.js" defer></script>
+  <script src="js/chatbot.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WEB VERSE — Website Development & Digital Design</title>
+  <meta name="description"
+    content="WEB VERSE builds professional websites for businesses, restaurants, schools and football academies. Custom design, development and support — based in Kampala, working worldwide.">
+  <meta name="theme-color" content="#05070f">
+  <meta name="author" content="WEB VERSE">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="WEB VERSE">
+  <meta property="og:title" content="WEB VERSE — We build digital experiences that move businesses forward">
+  <meta property="og:description"
+    content="Professional website development and digital design for businesses, restaurants, schools and football academies.">
+  <meta property="og:image" content="assets/images/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="WEB VERSE — Website Development & Digital Design">
+  <meta name="twitter:description" content="We build digital experiences that move businesses forward.">
+  <meta name="twitter:image" content="assets/images/og-image.png">
+
+  <link rel="icon" href="assets/logo/globe.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="assets/logo/globe.jpg">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="WEB VERSE — home">
+        <span class="brand-mark globe-mark"><img src="assets/logo/globe.jpg" alt=""></span>
+        <span class="brand-word">WEB <em>VERSE</em></span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-sm btn-primary" href="start-project.html">Start a Project</a>
+      </div>
+
+      <button class="nav-toggle" type="button" data-nav-toggle aria-expanded="false" aria-controls="mobile-nav"
+        aria-label="Open menu">
+        <svg class="icon" aria-hidden="true">
+          <use href="assets/icons/icons.svg#i-menu"></use>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-nav" id="mobile-nav">
+      <a href="index.html" data-nav>Home</a>
+      <a href="services.html" data-nav>Services</a>
+      <a href="portfolio.html" data-nav>Portfolio</a>
+      <a href="about.html" data-nav>About</a>
+      <a href="contact.html" data-nav>Contact</a>
+      <div class="mobile-auth">
+        <a class="btn btn-primary" href="start-project.html">Start a Project</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ============ FULL-BLEED HERO ============ -->
+    <section class="hero-bleed" aria-labelledby="hero-title">
+      <div class="hero-ambient" aria-hidden="true"></div>
+
+      <div class="hero-bleed-inner">
+        <div class="hero-bleed-copy">
+          <div class="hero-badge" data-reveal>
+            <span class="dot" aria-hidden="true"></span>
+            Website development studio
+            <span class="chip">Kampala · Worldwide</span>
+          </div>
+
+          <h1 id="hero-title" data-reveal style="--delay:60ms">
+            <span class="line">We build digital</span>
+            <span class="line accent">experiences that</span>
+            <span class="line">move businesses</span>
+            <span class="line">forward.</span>
+          </h1>
+
+          <p class="hero-sub" data-reveal style="--delay:140ms">
+            From professional business websites to complete digital experiences, WEB VERSE transforms your ideas into
+            powerful online platforms.
+          </p>
+
+          <div class="hero-actions" data-reveal style="--delay:200ms">
+            <a class="btn btn-primary btn-lg" href="start-project.html">
+              Start a Project
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg>
+            </a>
+            <a class="btn btn-ghost btn-lg" href="portfolio.html">Explore Our Work</a>
+          </div>
+
+          <div class="hero-proof" data-reveal style="--delay:260ms">
+            <span class="label">Live projects</span>
+            <div class="proof-links">
+              <a href="https://redheads-japa-cafe.github.io/Redheads-Japa-Cafe/" target="_blank"
+                rel="noopener noreferrer">Redheads Japa Cafe</a>
+              <a href="https://red-sea-academy.github.io/Red-Sea-Academy/" target="_blank" rel="noopener noreferrer">Red
+                Sea Academy</a>
+              <a href="https://ajente-soccer-academy.github.io/.com/" target="_blank" rel="noopener noreferrer">Ajente
+                Soccer Academy</a>
+              <a href="https://vikas-international-school-qss7p19k.teamily.run" target="_blank"
+                rel="noopener noreferrer">Vikas International School</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="globe-stage" aria-hidden="true">
+          <div class="globe-halo"></div>
+          <div class="globe-orbit orbit-1"></div>
+          <div class="globe-orbit orbit-2"></div>
+          <div class="globe-orbit orbit-3"></div>
+          <div class="globe-sphere">
+            <img src="assets/logo/globe.jpg" alt="">
+            <span class="globe-shine"></span>
+          </div>
+          <span class="globe-node n1"></span>
+          <span class="globe-node n2"></span>
+          <span class="globe-node n3"></span>
+          <span class="globe-node n4"></span>
+        </div>
+      </div>
+
+      <div class="scroll-cue" aria-hidden="true"><span>Scroll</span><i></i></div>
+    </section>
+
+    <!-- ============ TRUST MARQUEE ============ -->
+    <section class="trust" aria-label="Who we build for">
+      <div class="container trust-inner">
+        <span class="trust-label">Built for</span>
+        <div class="marquee">
+          <div class="marquee-track">
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-utensils"></use>
+              </svg>Restaurants &amp; cafés</span>
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-graduation"></use>
+              </svg>Schools &amp; colleges</span>
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-football"></use>
+              </svg>Football academies</span>
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-briefcase"></use>
+              </svg>Businesses</span>
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-cart"></use>
+              </svg>Online stores</span>
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-sparkles"></use>
+              </svg>Personal brands</span>
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-globe"></use>
+              </svg>Organisations</span>
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-utensils"></use>
+              </svg>Restaurants &amp; cafés</span>
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-graduation"></use>
+              </svg>Schools &amp; colleges</span>
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-football"></use>
+              </svg>Football academies</span>
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-briefcase"></use>
+              </svg>Businesses</span>
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-cart"></use>
+              </svg>Online stores</span>
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-sparkles"></use>
+              </svg>Personal brands</span>
+            <span class="marquee-item"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-globe"></use>
+              </svg>Organisations</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SERVICES ============ -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <span class="eyebrow" data-reveal>What we do</span>
+            <h2 class="h2" data-reveal style="--delay:60ms">Everything your organisation needs to win online.</h2>
+            <p class="lead" data-reveal style="--delay:120ms">Ten focused services, one standard: thoughtful design,
+              clean engineering, and a website that actually earns its keep.</p>
+          </div>
+          <div class="section-head__aside" data-reveal style="--delay:180ms">
+            <a class="link-arrow" href="services.html">
+              All services in detail
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" data-reveal>
+            <span class="service-icon"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-briefcase"></use>
+              </svg></span>
+            <h3>Business Website Development</h3>
+            <p>A credible, professional home for your company — built to turn visitors into enquiries.</p>
+            <ul class="service-benefits">
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Clear service pages and calls to action</li>
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Fast, mobile-first and search-ready</li>
+            </ul>
+            <a class="link-arrow" href="start-project.html?type=Business%20website">Get started <svg class="icon"
+                aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg></a>
+          </article>
+
+          <article class="service-card" data-reveal style="--delay:40ms">
+            <span class="service-icon"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-utensils"></use>
+              </svg></span>
+            <h3>Restaurant Website Development</h3>
+            <p>Menus, reservations and atmosphere — an online presence that makes people hungry.</p>
+            <ul class="service-benefits">
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Filterable menus and photo galleries</li>
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Bookings, location and opening hours</li>
+            </ul>
+            <a class="link-arrow" href="start-project.html?type=Restaurant%20website">Get started <svg class="icon"
+                aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg></a>
+          </article>
+
+          <article class="service-card" data-reveal style="--delay:80ms">
+            <span class="service-icon"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-graduation"></use>
+              </svg></span>
+            <h3>School Website Development</h3>
+            <p>Admissions, curriculum and campus life presented clearly for parents and students.</p>
+            <ul class="service-benefits">
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Admissions and fees information</li>
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>News, events and galleries</li>
+            </ul>
+            <a class="link-arrow" href="start-project.html?type=School%20website">Get started <svg class="icon"
+                aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg></a>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <span class="service-icon"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-football"></use>
+              </svg></span>
+            <h3>Football Academy Websites</h3>
+            <p>Programmes, trials and registration — built for academies recruiting players and parents.</p>
+            <ul class="service-benefits">
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Training schedules and programmes</li>
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Trial and application forms</li>
+            </ul>
+            <a class="link-arrow" href="start-project.html?type=Football%20academy%20website">Get started <svg
+                class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg></a>
+          </article>
+
+          <article class="service-card" data-reveal style="--delay:40ms">
+            <span class="service-icon"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-cart"></use>
+              </svg></span>
+            <h3>E-commerce Website Development</h3>
+            <p>Sell online with a store that is simple to browse, simple to buy from, simple to run.</p>
+            <ul class="service-benefits">
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Product catalogue and checkout</li>
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Order management and payment setup</li>
+            </ul>
+            <a class="link-arrow" href="start-project.html?type=E-commerce%20website">Get started <svg class="icon"
+                aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg></a>
+          </article>
+
+          <article class="service-card" data-reveal style="--delay:80ms">
+            <span class="service-icon"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-refresh"></use>
+              </svg></span>
+            <h3>Website Redesign</h3>
+            <p>Keep what works, rebuild what does not. A modern site on the brand you already have.</p>
+            <ul class="service-benefits">
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Structure and content audit</li>
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Fresh design, faster performance</li>
+            </ul>
+            <a class="link-arrow" href="start-project.html?type=Other">Get started <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg></a>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <span class="service-icon"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-pen"></use>
+              </svg></span>
+            <h3>UI/UX Design</h3>
+            <p>Wireframes, design systems and prototypes that make the build predictable.</p>
+            <ul class="service-benefits">
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>User flows and wireframes</li>
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Reusable design system</li>
+            </ul>
+            <a class="link-arrow" href="start-project.html?type=Other">Get started <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg></a>
+          </article>
+
+          <article class="service-card" data-reveal style="--delay:40ms">
+            <span class="service-icon"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-layout"></use>
+              </svg></span>
+            <h3>Landing Page Development</h3>
+            <p>One page, one goal. Campaign pages built to convert, not just to look good.</p>
+            <ul class="service-benefits">
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Conversion-focused structure</li>
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Analytics and form tracking</li>
+            </ul>
+            <a class="link-arrow" href="start-project.html?type=Other">Get started <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg></a>
+          </article>
+
+          <article class="service-card" data-reveal style="--delay:80ms">
+            <span class="service-icon"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-wrench"></use>
+              </svg></span>
+            <h3>Website Maintenance</h3>
+            <p>Updates, backups, security and content changes — so your site never falls behind.</p>
+            <ul class="service-benefits">
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Scheduled updates and backups</li>
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Content edits on request</li>
+            </ul>
+            <a class="link-arrow" href="start-project.html?type=Other">Get started <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg></a>
+          </article>
+
+          <article class="service-card" data-reveal>
+            <span class="service-icon"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-code"></use>
+              </svg></span>
+            <h3>Custom Website Solutions</h3>
+            <p>Booking systems, dashboards, portals and integrations built around how you work.</p>
+            <ul class="service-benefits">
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Custom workflows and portals</li>
+              <li><svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-check"></use>
+                </svg>Secure, documented handover</li>
+            </ul>
+            <a class="link-arrow" href="start-project.html?type=Other">Get started <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg></a>
+          </article>
+
+          <article class="service-card service-card--cta" data-reveal style="--delay:40ms">
+            <span class="service-icon"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-sparkles"></use>
+              </svg></span>
+            <h3>Not sure what you need?</h3>
+            <p>Tell us about your organisation and what you are trying to achieve. We will recommend the right approach
+              — no obligation.</p>
+            <a class="btn btn-primary" href="contact.html">Talk to us <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURED WORK ============ -->
+    <section class="section section--flush-top" id="work">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <span class="eyebrow" data-reveal>Selected work</span>
+            <h2 class="h2" data-reveal style="--delay:60ms">Our work speaks for itself.</h2>
+            <p class="lead" data-reveal style="--delay:120ms">Real websites, live right now. Open any of them and judge
+              for yourself — every project below is built, shipped and running.</p>
+          </div>
+          <div class="section-head__aside" data-reveal style="--delay:180ms">
+            <a class="link-arrow" href="portfolio.html">
+              View full portfolio
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-arrow-right"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="work-grid">
+          <article class="work-card" data-reveal>
+            <div class="work-media">
+              <div class="browser-bar">
+                <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="browser-url">redheads-japa-cafe.github.io</span>
+              </div>
+              <img src="assets/images/project-redheads-japa-cafe.webp" width="1200" height="900" loading="lazy"
+                alt="Redheads Japa Cafe website homepage with menu categories">
+            </div>
+            <div class="work-body">
+              <div class="work-tags"><span class="tag tag--accent">Restaurant</span><span class="tag">Menu &amp;
+                  bookings</span></div>
+              <h3>Redheads Japa Cafe</h3>
+              <p>A professional restaurant website designed to showcase the restaurant, its services and its online
+                presence.</p>
+              <div class="work-actions">
+                <a class="btn btn-sm btn-ghost" href="https://redheads-japa-cafe.github.io/Redheads-Japa-Cafe/"
+                  target="_blank" rel="noopener noreferrer">
+                  View Live Website
+                  <svg class="icon" aria-hidden="true">
+                    <use href="assets/icons/icons.svg#i-arrow-up-right"></use>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <article class="work-card" data-reveal style="--delay:80ms">
+            <div class="work-media">
+              <div class="browser-bar">
+                <span class="browser-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="browser-url">red-sea-academy.github.io</span>
+              </div>
+              <img src="assets/images/project-red-sea-academy.webp" width="1200" height="900" loading="lazy"
+                alt="Red Sea Academy football academy website homepage">
+            </div>
+            <div class="work-body">
+              <div class="work-tags"><span class="tag tag--accent">Football academy</span><span
+                  class="tag">Programmes</span></div>
+              <h3>Red Sea Academy</h3>
+              <p>A professional football academy website designed to present the academy, its identity and its football
+                development opportunities.</p>
+              <div class="work-actions">
+                <a class="btn btn-sm btn-ghost" href="https://red-sea-academy.github.io/Red-Sea-Academy/"
+                  target="_blank" rel="noopener noreferrer">
+                  View Live Website
+                  <svg class="icon" aria-hidden="true">
+                    <use href="assets/icons/icons.svg#i-arrow-up-right"></use>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <span class="eyebrow" data-reveal>How we work</span>
+            <h2 class="h2" data-reveal style="--delay:60ms">A clear process, from first message to launch.</h2>
+            <p class="lead" data-reveal style="--delay:120ms">No black boxes. You always know what stage your project is
+              at, what is next, and who to talk to.</p>
+          </div>
+        </div>
+
+        <div class="process">
+          <div class="process-step" data-reveal>
+            <span class="process-num">01</span>
+            <h3>Discover</h3>
+            <p>We start with your organisation, your audience and the one action your website must drive. Scope and
+              quote are agreed in writing.</p>
+          </div>
+          <div class="process-step" data-reveal style="--delay:80ms">
+            <span class="process-num">02</span>
+            <h3>Design</h3>
+            <p>Structure first, then visuals. You review the layout and look before a single line of production code is
+              written.</p>
+          </div>
+          <div class="process-step" data-reveal style="--delay:160ms">
+            <span class="process-num">03</span>
+            <h3>Build</h3>
+            <p>Clean, responsive development with real content — tested on phones, tablets and desktop, then reviewed
+              with you.</p>
+          </div>
+          <div class="process-step" data-reveal style="--delay:240ms">
+            <span class="process-num">04</span>
+            <h3>Launch &amp; support</h3>
+            <p>We deploy, connect your domain, hand over the keys and stay available for updates and maintenance.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="section section--tight">
+      <div class="container">
+        <div class="stats-band" data-reveal>
+          <div class="stat-cell">
+            <div class="value"><span data-count="4">4</span></div>
+            <div class="label">Live client projects you can open right now</div>
+          </div>
+          <div class="stat-cell">
+            <div class="value"><span data-count="10">10</span></div>
+            <div class="label">Website and design services under one roof</div>
+          </div>
+          <div class="stat-cell">
+            <div class="value"><span data-count="2">2</span></div>
+            <div class="label">Founders working directly on every project</div>
+          </div>
+          <div class="stat-cell">
+            <div class="value"><span data-count="1">1</span></div>
+            <div class="label">Point of contact from brief to launch</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section class="section section--flush-top">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-head__copy">
+            <span class="eyebrow" data-reveal>Why WEB VERSE</span>
+            <h2 class="h2" data-reveal style="--delay:60ms">Built properly, not just built fast.</h2>
+          </div>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card" data-reveal>
+            <span class="icon-wrap"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-pen"></use>
+              </svg></span>
+            <h3>Design that earns trust</h3>
+            <p>Typography, spacing and hierarchy are treated as seriously as the code. Your website should look like the
+              organisation you want to be.</p>
+          </article>
+          <article class="feature-card" data-reveal style="--delay:80ms">
+            <span class="icon-wrap"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-shield"></use>
+              </svg></span>
+            <h3>Engineered to last</h3>
+            <p>Responsive layouts, accessible markup, sensible performance and secure foundations — so the site still
+              holds up in two years.</p>
+          </article>
+          <article class="feature-card" data-reveal style="--delay:160ms">
+            <span class="icon-wrap"><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-users"></use>
+              </svg></span>
+            <h3>People, not tickets</h3>
+            <p>You speak to the founders who build your site. Questions get answered by the person who actually wrote
+              the code.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CTA ============ -->
+    <section class="section section--flush-top">
+      <div class="container">
+        <div class="cta-band" data-reveal>
+          <div class="cta-inner">
+            <div class="cta-copy">
+              <h2>Your next customer is looking for you online.</h2>
+              <p>Tell us what you do and who you serve. We will come back with a clear plan, a fixed quote and a
+                timeline — usually within one working day.</p>
+            </div>
+            <div class="cta-actions">
+              <a class="btn btn-primary btn-lg" href="start-project.html">
+                Start a Project
+                <svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-arrow-right"></use>
+                </svg>
+              </a>
+              <a class="btn btn-ghost" href="https://wa.me/256751802927" target="_blank" rel="noopener noreferrer">
+                <svg class="icon" aria-hidden="true">
+                  <use href="assets/icons/icons.svg#i-whatsapp"></use>
+                </svg>
+                Chat on WhatsApp
+              </a>
+              <span class="cta-note">No obligation · Reply within one working day</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="WEB VERSE — home">
+            <span class="brand-mark globe-mark"><img src="assets/logo/globe.jpg" alt=""></span>
+            <span class="brand-word">WEB <em>VERSE</em></span>
+          </a>
+          <p>Turning ideas into digital experiences. We build professional websites for businesses, schools, restaurants
+            and football academies.</p>
+          <div class="footer-social">
+            <a class="social-btn social-btn--ig" href="https://www.instagram.com/elam_10/" target="_blank"
+              rel="noopener noreferrer" aria-label="WEB VERSE on Instagram">
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-instagram"></use>
+              </svg>
+            </a>
+            <a class="social-btn social-btn--wa" href="https://wa.me/256751802927" target="_blank"
+              rel="noopener noreferrer" aria-label="Chat with WEB VERSE on WhatsApp">
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-whatsapp"></use>
+              </svg>
+            </a>
+            <a class="social-btn" href="mailto:elamyirgalem@gmail.com" aria-label="Email WEB VERSE">
+              <svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-mail"></use>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Account</h4>
+          <ul>
+            <li><a href="start-project.html">Start a project</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-col--contact">
+          <h4>Get in touch</h4>
+          <ul class="footer-contact">
+            <li><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-mail"></use>
+              </svg><a href="mailto:elamyirgalem@gmail.com">elamyirgalem@gmail.com</a></li>
+            <li><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-whatsapp"></use>
+              </svg><a href="https://wa.me/256751802927" target="_blank" rel="noopener noreferrer">0751802927 · +256 751
+                802 927</a></li>
+            <li><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-instagram"></use>
+              </svg><a href="https://www.instagram.com/elam_10/" target="_blank" rel="noopener noreferrer">@elam_10</a>
+            </li>
+            <li><svg class="icon" aria-hidden="true">
+                <use href="assets/icons/icons.svg#i-map-pin"></use>
+              </svg>Kampala, Uganda</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> WEB VERSE. All Rights Reserved.</span>
+        <span class="made"><span class="dot-sep" aria-hidden="true"></span> Turning ideas into digital
+          experiences.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/core.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/chatbot.js" defer></script>
+</body>
+
+</html>

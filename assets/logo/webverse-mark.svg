@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="WEB VERSE logo mark">
+  <defs>
+    <linearGradient id="wvMark" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5B8CFF"/>
+      <stop offset="0.5" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="wvTile" x1="4" y1="2" x2="60" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0C1326"/>
+      <stop offset="1" stop-color="#05070F"/>
+    </linearGradient>
+    <radialGradient id="wvGlow" cx="0.2" cy="0.1" r="0.8">
+      <stop offset="0" stop-color="#4F7CFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#4F7CFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="1.4" y="1.4" width="61.2" height="61.2" rx="17" fill="url(#wvTile)"/>
+  <rect x="1.4" y="1.4" width="61.2" height="61.2" rx="17" fill="url(#wvGlow)"/>
+  <rect x="1.4" y="1.4" width="61.2" height="61.2" rx="17" fill="none" stroke="url(#wvMark)" stroke-opacity="0.55" stroke-width="1.4"/>
+  <path d="M15 19.5 L23.6 44.2 L32 30.2 L40.4 44.2 L49 19.5"
+        fill="none" stroke="url(#wvMark)" stroke-width="4.4"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M19.5 51.5 Q32 56 44.5 51.5" fill="none" stroke="#22D3EE" stroke-opacity="0.45"
+        stroke-width="1.6" stroke-linecap="round"/>
+</svg>

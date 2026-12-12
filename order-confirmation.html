@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Your order — WEB VERSE</title>
+  <meta name="theme-color" content="#05070f">
+  <link rel="icon" href="assets/logo/globe.jpg" type="image/jpeg">
+  <link rel="apple-touch-icon" href="assets/logo/globe.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/receipt.css">
+</head>
+
+<body class="receipt-page">
+
+  <header class="receipt-header">
+    <a class="brand" href="index.html" aria-label="WEB VERSE — home">
+      <span class="brand-mark globe-mark"><img src="assets/logo/globe.jpg" alt=""></span>
+      <span class="brand-word">WEB <em>VERSE</em></span>
+    </a>
+    <a class="link-quiet" href="index.html">Back to home</a>
+  </header>
+
+  <main class="receipt-main">
+    <div class="receipt-wrap">
+      <div class="receipt-intro">
+        <span class="eyebrow">Order summary</span>
+        <h1>This is what you ordered.</h1>
+        <p>Everything you entered is below. Choose one way to send it to us — nothing is sent until you press send in
+          the app that opens.</p>
+      </div>
+
+      <section class="receipt-card" id="receipt-card" aria-live="polite">
+        <div class="receipt-card-head">
+          <div>
+            <span class="receipt-label">Reference</span>
+            <strong id="receipt-ref">—</strong>
+          </div>
+          <span class="receipt-pill">Ready to send</span>
+        </div>
+
+        <div class="receipt-section">
+          <h2>Your website</h2>
+          <dl class="receipt-grid">
+            <div>
+              <dt>Website type</dt>
+              <dd id="r-type">—</dd>
+            </div>
+            <div>
+              <dt>Project name</dt>
+              <dd id="r-title">—</dd>
+            </div>
+            <div>
+              <dt>Organisation</dt>
+              <dd id="r-org">—</dd>
+            </div>
+            <div>
+              <dt>Budget</dt>
+              <dd id="r-budget">—</dd>
+            </div>
+            <div>
+              <dt>Expected completion</dt>
+              <dd id="r-date">—</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="receipt-section">
+          <h2>What you asked for</h2>
+          <ul class="receipt-features" id="r-features"></ul>
+          <div class="receipt-text">
+            <span class="receipt-label">Project description</span>
+            <p id="r-desc">—</p>
+          </div>
+          <div class="receipt-text" id="r-extra-wrap" hidden>
+            <span class="receipt-label">Additional information</span>
+            <p id="r-extra">—</p>
+          </div>
+        </div>
+
+        <div class="receipt-section">
+          <h2>Your details</h2>
+          <dl class="receipt-grid">
+            <div>
+              <dt>Full name</dt>
+              <dd id="r-name">—</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd id="r-email">—</dd>
+            </div>
+            <div>
+              <dt>WhatsApp</dt>
+              <dd id="r-phone">—</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="receipt-actions" id="receipt-actions">
+          <p>Send this order to WEB VERSE</p>
+          <div class="btn-row">
+            <a class="btn btn-primary" id="send-whatsapp" target="_blank" rel="noopener" href="#">
+              Send on WhatsApp
+            </a>
+            <a class="btn btn-ghost" id="send-email" href="mailto:elamyirgalem@gmail.com">
+              Send by Email
+            </a>
+          </div>
+          <p class="receipt-note">We reply on WhatsApp or email, usually within one working day.</p>
+        </div>
+
+        <div class="receipt-empty" id="receipt-empty" hidden>
+          <p>We couldn't find an order in this browser.</p>
+          <a class="btn btn-primary" href="start-project.html">Fill in the order form</a>
+        </div>
+      </section>
+
+      <p class="receipt-back"><a href="start-project.html">← Edit this order</a></p>
+    </div>
+  </main>
+
+  <footer class="receipt-footer">
+    <span>© <span data-year>2026</span> WEB VERSE. All Rights Reserved.</span>
+  </footer>
+
+  <script src="js/core.js" defer></script>
+  <script src="js/order-confirmation.js" defer></script>
+</body>
+
+</html>
